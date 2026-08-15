@@ -9,7 +9,7 @@ the experiment history while making each branch's role visible.
 committed C1/C2 implementation and the C3/C4 protocol tracks. The old
 `master` tip is preserved as a dated release snapshot.
 
-| Original ref | Source tip before rewrite | Normalized ref | Final tip after rewrite | Purpose |
+| Original ref | Source tip before rewrite | Normalized ref | Canonicalized tip after identity rewrite | Purpose |
 |---|---|---|---|---|
 | `orx/final-cumulative-regression-ordering` | `4b17a2943ab7bfbaf0da7b4260ee9b09be9da00e` | `main` | `0889610df427d7dc98a981358ad92cb7f039badb` | Cumulative campaign line and default branch |
 | `master` | `f73e1fe1186ca82054062df5dff115b8dcd75390` | `release/logbook-snapshot-2026-07-23` | `365f32138571beed6c21e77838245334ce0328ff` | Last pre-cumulative public logbook snapshot |
@@ -35,3 +35,6 @@ committed C1/C2 implementation and the C3/C4 protocol tracks. The old
   `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>`.
 - A pre-normalization bundle was verified at
   `/tmp/icml119-pre-normalization.bundle` before the history rewrite.
+- The tip column records the point immediately after identity normalization;
+  later documentation-only commits may advance `main`. Published refs are
+  checked again by `verify_final.py` and by the fresh-clone readback.
