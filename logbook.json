@@ -1,20 +1,22 @@
 {
   "schema_version": 1,
-  "title": "Repro - Joint ARD Sparsification",
+  "title": "ICML 2026 — Joint Model and Data Sparsification",
   "emoji": "✂️",
   "space_id": "DineshAI/vMcu1h3fOV",
   "paper": {
     "arxiv_id": "2605.29908",
-    "openreview_id": "vMcu1h3fOV"
+    "arxiv_version": "v1",
+    "openreview_id": "vMcu1h3fOV",
+    "title": "Joint Model and Data Sparsification via the Marginal Likelihood"
   },
   "tags": [
     "icml2026-repro",
     "paper-vMcu1h3fOV"
   ],
-  "updated_at": "2026-07-22T19:40:39+00:00",
+  "updated_at": "2026-08-15T00:00:00+00:00",
   "root": {
     "slug": "index",
-    "title": "Repro - Joint ARD Sparsification",
+    "title": "ICML 2026 — Joint Model and Data Sparsification",
     "file": "pages/index.md",
     "children": [
       {

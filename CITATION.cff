@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "ICML 2026 reproduction: Joint Model and Data Sparsification via the Marginal Likelihood"
+message: "If you use the reproduction code, cite this software record and the preferred paper citation."
+type: software
+version: "2026.08"
+date-released: 2026-08-15
+authors:
+  - name: MachineLearning-Nerd
+    email: MachineLearning-Nerd@users.noreply.github.com
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-joint-ard-sparsification"
+keywords:
+  - reproducibility
+  - sparse Bayesian learning
+  - automatic relevance determination
+  - robust regression
+  - ICML 2026
+preferred-citation:
+  type: article
+  title: "Joint Model and Data Sparsification via the Marginal Likelihood"
+  authors:
+    - family-names: Timans
+      given-names: Alexander
+    - family-names: Möllenhoff
+      given-names: Thomas
+    - family-names: Naesseth
+      given-names: Christian A.
+    - family-names: Khan
+      given-names: Mohammad Emtiyaz
+    - family-names: Nalisnick
+      given-names: Eric
+  year: 2026
+  journal: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: PMLR
+  volume: 306
+  url: "https://arxiv.org/abs/2605.29908"
+  doi: "10.48550/arXiv.2605.29908"

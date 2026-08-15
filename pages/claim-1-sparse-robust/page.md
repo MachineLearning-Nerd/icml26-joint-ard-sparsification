@@ -1,15 +1,17 @@
-# Claim 1 — Sparse + robust
+# Claim 1 — joint model and data sparsification
 
+The initial toy campaign showed the intended mechanism: feature precisions
+prune irrelevant model dimensions and per-sample noise variances down-weight
+contaminated observations. That result remains available in
+`outputs/c1_sparse_robust.csv` and `outputs/summary.json` as historical toy
+evidence.
 
----
-<!-- trackio-cell
-{"type": "markdown", "id": "cell_aa22131504ac", "created_at": "2026-07-17T06:44:46+00:00", "title": "C1: joint ARD yields sparsity AND robustness"}
--->
-**Claim 1:** jointly learning feature (γ) AND sample (λ) relevancies yields **sparse** models that are **robust** to data contamination, outperforming feature-only (homoscedastic) ARD.
+The current paper-scale evidence is the exactly-ten-route repair in
+[Claim 1 — Paper-scale exactly 10](../claim-1-paper-scale-exactly-10/page.md).
+It contains one synthetic route and nine tabular routes, 360 raw rows, nine
+supporting routes, and one adverse Protein route. Protein is retained because
+the joint model loses predictive RMSE there even though its sparsity and
+outlier-recall signals remain present.
 
-Across 10 random sparse-signal problems with 8 injected outliers each:
-- **Feature sparsity recovered (10/10):** irrelevant features pruned (1/γ → ~0).
-- **Outliers down-weighted (10/10):** per-sample λ on outliers ≪ λ on clean samples (e.g. 0.02 vs 5×10⁶), so the contamination is automatically de-emphasized.
-- **Robust prediction (10/10):** joint test RMSE < feature-only test RMSE in every trial (e.g. 0.12 vs 0.98) — feature-only ARD, with shared noise precision, is corrupted by the outliers.
-
-The single marginal-likelihood objective thus performs symmetric model+data pruning.
+**Scoped verdict:** `VERIFIED_SCOPED_MIXED`. This is finite-budget evidence,
+not a universal guarantee and not exact parity with unavailable author code.
